@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shudh Kashmir Dairy</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #007BFF; color: white; padding: 10px 20px; }
+        nav { display: flex; justify-content: space-around; }
+        .hero { background: url('hero.jpg') no-repeat center center; height: 300px; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+        .products, .order-form, .contact { padding: 20px; }
+        footer { background: #333; color: white; text-align: center; padding: 10px; }
+        .button { background: #28A745; color: white; padding: 10px 20px; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#order">Order Form</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Shudh Kashmir Dairy</h1>
+    <p>Pure and Natural Dairy Products</p>
+</section>
+
+<section class="products" id="products">
+    <h2>Our Products</h2>
+    <ul>
+        <li>Milk - Fresh and Pure</li>
+        <li>Curd - Creamy and Delicious</li>
+        <li>Paneer - Soft and Tasty</li>
+    </ul>
+</section>
+
+<section class="order-form" id="order">
+    <h2>Order Form</h2>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br>
+        <label for="product">Product:</label>
+        <select id="product" name="product">
+            <option value="milk">Milk</option>
+            <option value="curd">Curd</option>
+            <option value="paneer">Paneer</option>
+        </select><br>
+        <button type="submit" class="button">Order Now</button>
+    </form>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@shudhkashmirdairy.com</p>
+    <p>Phone: +91-12345-67890</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Shudh Kashmir Dairy</p>
+</footer>
+
+</body>
+</html>
